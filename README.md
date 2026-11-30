@@ -33,13 +33,13 @@ Motto     : 把每一帧都算清楚
 ## ▍手艺
 
 <p>
-  <img src="https://img.shields.io/badge/PowerShell-5.1-00A4EF?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Windows-10%2F11-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/PDH-counters-35E0FF?style=flat-square&logoColor=white" alt="PDH" />
-  <img src="https://img.shields.io/badge/.NET-GDI%2B-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/ComfyUI-workflow-7A5CFF?style=flat-square&logoColor=white" alt="ComfyUI" />
-  <img src="https://img.shields.io/badge/Git-version%20control-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/PowerShell_5.1-00A4EF?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell 5.1" />
+  <img src="https://img.shields.io/badge/Windows_10%2F11-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11" />
+  <img src="https://img.shields.io/badge/PDH_counters-35E0FF?style=flat-square&logoColor=white" alt="PDH counters" />
+  <img src="https://img.shields.io/badge/.NET_GDI%2B-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET GDI+" />
+  <img src="https://img.shields.io/badge/ComfyUI_workflow-7A5CFF?style=flat-square&logoColor=white" alt="ComfyUI workflow" />
+  <img src="https://img.shields.io/badge/Python_3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.x" />
+  <img src="https://img.shields.io/badge/Git_version_control-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ## ▍项目
